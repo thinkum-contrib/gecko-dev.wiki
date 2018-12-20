@@ -46,7 +46,7 @@ The following tags were created in an earlier effort to produce this merged sour
 * **Tmux**
 * **Konsole**
 * **Termux** (Android)
-* **Git** (FreeBSD 11.2 Ports)
+* **Git** (FreeBSD 11.2 + Ports)
 
 # References
 
