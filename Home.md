@@ -54,7 +54,13 @@ The following tags were created in an earlier effort to produce this merged sour
 
     * [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer), 
 
-    * [Build Instructions](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions), for Firefox Desktop builds, with accompanying introductions to per-platform build requisites
+    * [Build Instructions](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions) for Firefox Desktop builds, with accompanying overviews about per-platform build requisites
+
+        * [Linux Prerequisites](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Linux_Prerequisites)
+
+        * [Building Firefox for Windows](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites) using [MozillaBuild](https://wiki.mozilla.org/MozillaBuild)
+
+        * [Building Firefox for macOS](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Mac_OS_X_Prerequisites)
 
     * [Simple Firefox for Android Build](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Simple_Firefox_for_Android_build), Firefox for Android
 
