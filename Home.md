@@ -14,4 +14,10 @@ In addition to these generated changesets, this repository also contains a small
 
 # Development of xulrunner-dev
 
-**[TBD]**
+**[Ed. Note: TBD]**
+
+# References
+
+**[Ed. Note : Work in Progress]**
+
+* [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer), from _[MDN web docs](https://developer.mozilla.org/en-US/)_
