@@ -39,6 +39,9 @@ The following tags were created in an earlier effort to produce this merged sour
 
 **[Ed. Note: TBD]**
 
+## Contributing to Mozilla Upstream Development
+
+This source repository ([xulrunner-dev][xulrunner-dev]) was initialized as a fork onto a Git repository ([gecko-dev][gecko-dev]), such that the original Git repository is not monitored for direct contributions. The original Git repository is derived, in an automated manner, from the `mozilla-central` Hg repository. Any changesets developed in this repository, such as may be conducive towards further development and support with the Firefox platform, may be presented to Mozilla's Bugzilla service, with an overview describing the contribution and one or more normal, "Unified Diff" assets representing the contributed work, in "Patch" form.
 
 # Tools Used in Maintaining This Repository
 
