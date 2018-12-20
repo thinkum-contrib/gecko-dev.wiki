@@ -28,7 +28,7 @@ In addition to these generated changesets and corresponding _changeset merge_ ch
 
 * [**`thinkum/gecko/xulrunner_removed`**](https://github.com/thinkum-contrib/xulrunner-dev/tree/thinkum/gecko/xulrunner_removed) : denotes the changeset in which the `xulrunner` sub-directory was removed from the repository's main working set.
 
-The following tags were created in an earlier effort to produce this merged changeset, and are - in effect - unused, this repository
+The following tags were created in an earlier effort to produce this merged source code repository, and are - in effect - unused, in this repository
 
 * `thinkum/join/xulrunner/mergerev`
 * `thinkum/join/xulrunner/baserev`
