@@ -52,7 +52,7 @@ The following tags were created in an earlier effort to produce this merged sour
 
 * **Selections from the [MDN web docs](https://developer.mozilla.org/en-US/)**
 
-    * [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer), 
+    * [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer)
 
     * [Build Instructions](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions) for Firefox Desktop builds, with accompanying overviews about per-platform build requisites
 
