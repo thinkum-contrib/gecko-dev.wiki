@@ -61,7 +61,7 @@ This source repository ([xulrunner-dev][xulrunner-dev]) was initialized as a for
 
         * [Linux Prerequisites](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Linux_Prerequisites)
 
-        * [Building Firefox for Windows](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites) using [MozillaBuild](https://wiki.mozilla.org/MozillaBuild)
+        * [Building Firefox for Windows](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites) using [MozillaBuild](https://wiki.mozilla.org/MozillaBuild) and the Mozilla `mach` (py-make) build tool
 
         * [Building Firefox for macOS](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Mac_OS_X_Prerequisites)
 
