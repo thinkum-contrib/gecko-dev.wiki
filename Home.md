@@ -1,6 +1,6 @@
 # Overview
 
-The [xulrunner-dev][xulrunner-dev] repository at [GitHub](https://github.com/) was created principally for the purpose of recovering the `xulrunner` source code, such that became an _extant_ feature of the [mozilla-central](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/mozilla-central) Mecurical (Hg) repository, in February of 2016. 
+The [xulrunner-dev][xulrunner-dev] repository at [GitHub](https://github.com/) was created principally for the purpose of recovering the `xulrunner` source code, such that became an _extant_ feature of the [mozilla-central](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/mozilla-central) Mecurical (Hg) repository, in February of 2016 [[QA](https://bugzilla.mozilla.org/show_bug.cgi?id=1221724)]. 
 
 This repository has been created as a fork of Mozilla's [gecko-dev][gecko-dev] repository, principally for a purpose of maintaining interoperability onto the ongoing development of the Mozilla Gecko source code, commensurate to the effort for restoring `xulrunner` as a stand-alone component of the Mozilla framework. 
 
@@ -50,9 +50,36 @@ The following tags were created in an earlier effort to produce this merged sour
 
 # References
 
-**[Ed. Note : Work in Progress]**
+* **Selections from the [MDN web docs](https://developer.mozilla.org/en-US/)**
 
-* [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer), from _[MDN web docs](https://developer.mozilla.org/en-US/)_
+    * [Contributing to the Mozilla code base](https://developer.mozilla.org/en-US/docs/Mozilla/Developer), 
+
+    * [Build Instructions](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions), for Firefox Desktop builds, with accompanying introductions to per-platform build requisites
+
+    * [Simple Firefox for Android Build](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Simple_Firefox_for_Android_build), Firefox for Android
+
+    * Reference to [Firefox for iOS](https://github.com/mozilla-mobile/firefox-ios), at [mozilla-mobile](https://github.com/mozilla-mobile) (GitHub)
+
+
+* **Selections from the [MDN Archives](https://developer.mozilla.org/en-US/docs/Archive)**
+
+    * [List of Mozilla-Based Applications](https://developer.mozilla.org/en-US/docs/Archive/List_of_Mozilla-Based_Applications)
+
+    * [List of Former Mozilla-Based Applications](https://developer.mozilla.org/en-US/docs/Archive/List_of_Former_Mozilla-Based_Applications)
+
+    * [XULRunner](https://developer.mozilla.org/en-US/docs/Archive/Mozilla/XULRunner)
+
+* **Distributions of xulrunner**
+
+    * [xulrunner](https://launchpad.net/xulrunner) at [Ubuntu Launchpad](https://launchpad.net/), providing information about xulrunner availability for [Debian GNU/Linux](http://www.debian.org/) and [Ubuntu](http://www.ubuntu.com) platforms
+
+    * [XULRunner/Old Releases](https://developer.mozilla.org/en-US/docs/Archive/Mozilla/XULRunner/Old_releases) from the [MDN Archives](https://developer.mozilla.org/en-US/docs/Archive)
+
+* **Standards and Conventions for Component-Based Software Engineering with JavaScript**
+
+    * [Standard ECMA-290, ECMAScript Components Specification](http://www.ecma-international.org/publications/standards/Ecma-290.htm). June 1999. ECMA. [[Withdrawn](http://www.ecma-international.org/publications/standards/Standardwithdrawn.htm)]
+
+    * [NPM](https://www.npmjs.com/), package manager for [Node.JS](https://nodejs.org/en/) applications using the Google [V8](https://v8.dev/) JavaScript engine
 
 
 [gecko-dev]: https://github.com/mozilla/gecko-dev
